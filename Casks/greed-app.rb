@@ -1,8 +1,8 @@
 cask "greed-app" do
-  version "0.4.3"
-  sha256 "951f56cee10d389a22f310d68962b7c4cf2015518d46997da6e62fe6e52fe66b"
+  version "0.4.4"
+  sha256 "0b69b2de19a026fbb48bd90ac95bf936abef58a6d52365e4da973585d9fbb8fa"
 
-  url "https://github.com/johnae/greed/releases/download/v0.4.3/greed-#{version}-macos.zip"
+  url "https://github.com/johnae/greed/releases/download/v0.4.4/greed-#{version}-macos.zip"
   name "Greed"
   desc "Fast, extensible modal editor with agents as first-class clients"
   homepage "https://github.com/johnae/greed"
