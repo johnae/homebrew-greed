@@ -4,18 +4,19 @@ class Greed < Formula
   license "MPL-2.0"
 
   if OS.mac?
-    url "https://github.com/johnae/greed/releases/download/v0.5.0/greed-0.5.0-macos-universal.tar.gz"
-    sha256 "b600127a7519c3ffb61b932ab30a879cdc3145447e517bc7ee7f9d318037b8cb"
+    url "https://github.com/johnae/greed/releases/download/v0.6.0/greed-0.6.0-macos-universal.tar.gz"
+    sha256 "d3e93bd48198bb6fafa002a0177a291825b0b822cc75a3331e39900c976fde16"
   elsif Hardware::CPU.arm?
-    url "https://github.com/johnae/greed/releases/download/v0.5.0/greed-0.5.0-linux-aarch64.tar.gz"
-    sha256 "b715debc12d18d9a10c5e417fd4f12f197fa4e3e1c8e9cb10eab08f531d70790"
+    url "https://github.com/johnae/greed/releases/download/v0.6.0/greed-0.6.0-linux-aarch64.tar.gz"
+    sha256 "81f06b02ec43854b3bb00f0011d9eca0b2400b2d93ec3d7b1225c598f83507f1"
   else
-    url "https://github.com/johnae/greed/releases/download/v0.5.0/greed-0.5.0-linux-x86_64.tar.gz"
-    sha256 "7980502511610ac2555fb8c4c5bffa6641d9530bdf332b0ab4c9ef6fd2964329"
+    url "https://github.com/johnae/greed/releases/download/v0.6.0/greed-0.6.0-linux-x86_64.tar.gz"
+    sha256 "a667375b64a963cd00e47d3d564cda597037fe36cd5394b49c73dfb79d6e917b"
   end
 
   def install
-    bin.install "bin/greed", "bin/greed-mail", "bin/greed-matrix", "bin/greed-mattermost"
+    bin.install "bin/greed", "bin/greed-mail", "bin/greed-matrix", "bin/greed-mattermost",
+      "bin/greed-iroh"
     share.install Dir["share/*"] if OS.linux?
   end
 
